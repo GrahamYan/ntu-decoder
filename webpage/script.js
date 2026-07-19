@@ -351,11 +351,11 @@ function drawSurface(svg, instance, errors, activeEvents) {
     }
   }
 
-  drawText(svg, "Surface code: local plaquette/star checks on a planar lattice", {
-    x: 24,
-    y: 470,
-    class: "qec-svg-caption",
-  });
+  // drawText(svg, "Surface code: local plaquette/star checks on a planar lattice", {
+  //   x: 24,
+  //   y: 470,
+  //   class: "qec-svg-caption",
+  // });
 }
 
 function bbPointIndex(item) {
